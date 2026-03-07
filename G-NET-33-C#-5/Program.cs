@@ -68,7 +68,7 @@ namespace G_NET_33_C__5
 
             //int max = int.MinValue;
             //int min = int.MaxValue;
-            
+
             //for (int i = 0; i < arr.Length; i++)
             //{
             //    int num;
@@ -106,6 +106,53 @@ namespace G_NET_33_C__5
 
 
 
+            #endregion
+            #region Q2
+            //int[,] studentGrades = new int[3, 4];
+            //int num;
+            //bool isParsed;
+            //for (int i = 0; i < studentGrades.Length; i++)
+            //{
+            //    int students = i / studentGrades.GetLength(1);
+            //    int grades = i % studentGrades.GetLength(1);
+
+            //    do
+            //    {
+            //        Console.Write($"Enter student {students + 1} grade {grades + 1}: ");
+            //        isParsed = int.TryParse(Console.ReadLine(), out num);
+            //    }
+            //    while (!isParsed);
+            //    studentGrades[students, grades] = num;
+            //}
+            //Console.WriteLine("=================================");
+            //int sum = 0;
+            //int studentSum = 0;
+            //double avg;
+
+            //for (int i = 0; i < studentGrades.Length; i++)
+            //{
+            //    int rows = i / studentGrades.GetLength(1);
+            //    int cols = i % studentGrades.GetLength(1);
+
+            //    int grade = studentGrades[rows, cols];
+
+            //    sum += grade;
+            //    studentSum += grade;
+
+            //    if (cols == studentGrades.GetLength(1) - 1)
+            //    {
+            //        avg = (double)studentSum / studentGrades.GetLength(1);
+            //        Console.WriteLine($"Average of student {rows + 1} = {avg}");
+
+            //        studentSum = 0;
+            //    }
+            //}
+
+            //Console.WriteLine("===========================");
+
+            //avg = (double)sum / studentGrades.Length;
+
+            //Console.WriteLine($"Average of Overall students = {avg}");
             #endregion
             #endregion
 
