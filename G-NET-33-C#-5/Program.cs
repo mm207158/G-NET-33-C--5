@@ -9,8 +9,8 @@ namespace G_NET_33_C__5
         {
             #region Part 01
             #region Q1
-          
-             
+
+
             //bool isParsed;
             //Days days;
             //do
@@ -58,6 +58,57 @@ namespace G_NET_33_C__5
 
             #endregion
             #endregion
+            #region Part 02
+            #region  Q1
+            //Console.Write("Please Enter Array size : ");
+            //bool isParsed = int.TryParse(Console.ReadLine(), out int size);
+            //int[] arr = new int[size];
+            //int sum = 0;
+            //double avg = 0;
+
+            //int max = int.MinValue;
+            //int min = int.MaxValue;
+            
+            //for (int i = 0; i < arr.Length; i++)
+            //{
+            //    int num;
+            //    do
+            //    {
+            //        Console.Write($"Enter Element [{i}] : ");
+            //        isParsed = int.TryParse(Console.ReadLine(), out num);
+
+            //    } while (!isParsed);
+
+            //    arr[i] = num;
+
+            //    sum += arr[i];
+
+            //    if (arr[i] > max)
+            //        max = arr[i];
+
+            //    if (arr[i] < min)
+            //        min = arr[i];
+            //}
+
+            //avg = (double)sum / arr.Length;
+
+            //Console.WriteLine($"Sum = {sum}");
+            //Console.WriteLine($"Average = {avg}");
+            //Console.WriteLine($"Max = {max}");
+            //Console.WriteLine($"Min = {min}");
+
+            //Console.Write($" Reverse is  ");
+
+            //for (int i = arr.Length-1; i>=0; i--)
+            //{
+            //    Console.Write($"  {arr[i]}, ");
+            //}
+
+
+
+            #endregion
+            #endregion
+
         }
     }
 }
